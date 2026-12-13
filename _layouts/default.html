@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+  <link rel="preload" href="{{ '/assets/fonts/source-serif-4-latin-400-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  {% feed_meta %}
+</head>
+<body>
+  <header class="site">
+    <a class="name" href="{{ '/' | relative_url }}">Marvin Mathony</a>
+    <nav>
+      <a href="{{ '/thoughts/' | relative_url }}">Some thoughts</a>
+      <a href="{{ '/cv/cv.pdf' | relative_url }}">CV</a>
+    </nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer class="site"><a href="{{ '/feed.xml' | relative_url }}">RSS</a></footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+title: Marvin Mathony
+description: PhD student in cognitive science and machine learning.
+author: Marvin Mathony
+url: https://marvinmathony.github.io
+baseurl: ""
+permalink: /thoughts/:year/:title/
+plugins: [jekyll-feed]
+exclude: [README.md, CLAUDE.md, docs, cv/cv.typ]
