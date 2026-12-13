@@ -9,7 +9,7 @@ I originally published this in a small literary magazine, called KLANG, which wa
   <figcaption>Edgar Degas, <em>Woman at a Window</em>, 1871–72. The Courtauld, London. Image via <a href="https://commons.wikimedia.org/wiki/File:Degas_-_Woman_at_a_Window,_1871-72.jpg">Wikimedia Commons</a>, CC BY-SA 4.0.</figcaption>
 </figure>
 
-<p class="preface" markdown="1">This text is inspired by Edgar Degas’ painting *Woman at the Window*, which he began painting in January 1871, while Paris was under siege by the Prussian army and cut off from the world. Marvin Mathony wrote this piece as a literary translation of that painting. The following is a translation into English.</p>
+<p class="preface" markdown="1">This text is inspired by Edgar Degas’ painting *Woman at the Window*, which he began painting in January 1871, while Paris was under siege by the Prussian army and cut off from the world. I wrote this originally in German. The following is a translation.</p>
 
 I have always adored Paris in autumn. But now I know that a city’s true autumn only reveals itself under siege. Nothing makes finality more ubiquitous than an enemy army the gates. The cheeks of Parisian women lost their carefree pastel colors of the summer and took on red hue that clamored for life. It may seem strange that these thoughts would be running through my head while defending Paris, but I couldn’t help myself.
 
