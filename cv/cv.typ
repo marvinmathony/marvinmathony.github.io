@@ -19,7 +19,7 @@
 #link("mailto:marvin.mathony@gmail.com")[marvin.mathony\@gmail.com] · #link("https://marvinmathony.github.io")[marvinmathony.github.io] · #link("https://scholar.google.com/citations?user=rfoiB5UAAAAJ")[Google Scholar] · #link("https://github.com/marvinmathony")[GitHub]
 
 == Education and research stays
-#entry([*Visiting researcher*, Princeton University, with Tom Griffiths], [Feb–May 2027 (upcoming)])
+#entry([*Research visit*, Princeton University, with Tom Griffiths], [Feb–May 2027 (upcoming)])
 #entry([*PhD*, Institute for Human-Centered AI, Helmholtz Munich], [since 2024], body: [Supervisor: Eric Schulz])
 #entry([*MSc Cognitive and Decision Sciences*, University College London], [2022–2023],
   body: [GPA 77.15 · Thesis: "Active Inference – A Possible Planning Mechanism in the Human Cognitive Apparatus?"])
