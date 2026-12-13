@@ -4,5 +4,12 @@ author: Marvin Mathony
 url: https://marvinmathony.github.io
 baseurl: ""
 permalink: /thoughts/:year/:title/
-plugins: [jekyll-feed]
+plugins: [jekyll-feed, jekyll-sitemap, jekyll-seo-tag]
+social:
+  name: Marvin Mathony
+  links:
+    - https://scholar.google.com/citations?user=rfoiB5UAAAAJ
+    - https://github.com/marvinmathony
+    - https://x.com/marvinmathony
+    - https://bsky.app/profile/marvinmathony.bsky.social
 exclude: [README.md, CLAUDE.md, docs, cv/cv.typ]
