@@ -71,7 +71,7 @@
 == Engagement
 #entry([*Delegate* to the state delegates' conference and *speaker* of a working group on rent and housing, for a progressive party], [2022–2023])
 #entry([*Work and Travel* in Australia], [2015])
-#entry([*Voluntary service* in Kenya: teaching science, mathematics and English at Ilpartimaro Primary School], [2014–2015])
+#entry([*Voluntary service* in Kenya], [2014–2015], body: [I had the fortune to live in a rural Maasai village, teaching in fourth grade at a primary school])
 
 == Languages and programming
 German (native) · English (fluent) · French, Spanish (B2) · Python, R, Matlab
