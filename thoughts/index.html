@@ -1,0 +1,9 @@
+---
+layout: default
+title: Some thoughts
+---
+<h1>Some thoughts</h1>
+<p>Occasional writings will be posted here.</p>
+<ul class="posts">
+{% for post in site.posts %}  <li><span class="date">{{ post.date | date: "%b %Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+{% endfor %}</ul>
