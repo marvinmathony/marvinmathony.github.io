@@ -74,4 +74,5 @@
 #entry([*Voluntary service* in Kenya], [2014–2015], body: [I had the fortune to live in a rural Maasai village, teaching in fourth grade at a primary school])
 
 == Languages and programming
-German (native) · English (fluent) · French, Spanish (B2) · Python, R, Matlab
+German (native), English (fluent), Spanish (B1), French (high school level) \
+Python, R, Matlab

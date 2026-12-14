@@ -24,7 +24,7 @@ footer.site { margin-top: 4rem; font-size: 0.85rem; color: var(--muted); }
 .intro p { margin-top: 0; }
 .photo { width: 100%; height: auto; border-radius: 4px; }
 .now { padding-left: 0.85rem; border-left: 2px solid var(--accent); font-style: italic; }
-.now span { display: block; font-style: normal; font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.now span { display: block; font-style: normal; font-size: 0.9rem; color: var(--muted); }
 .icons { display: flex; gap: 1rem; margin: 1.25rem 0 0; }
 .icons svg { width: 1.2rem; height: 1.2rem; fill: var(--muted); }
 .icons a:hover svg { fill: var(--accent); }
